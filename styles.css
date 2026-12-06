@@ -649,3 +649,76 @@
     min-height: 280px;
   }
 }
+
+
+/* ==================================
+   NURPATH BIOSYSTEMS - NAVIGATION
+================================== */
+
+/* Main navigation */
+.primary-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Navigation links */
+.primary-nav > a:not(.nav-cta),
+.primary-nav .dropdown-toggle {
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: #29465D;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Hover effect */
+.primary-nav > a:not(.nav-cta):hover,
+.primary-nav .dropdown-toggle:hover {
+  color: #20A995;
+}
+
+/* Publications dropdown button */
+.primary-nav .dropdown-toggle {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px 0;
+}
+
+/* Dropdown arrow */
+.primary-nav .dropdown-arrow {
+  color: #20A995;
+  font-size: 15px;
+  margin-left: 5px;
+}
+
+/* Contact button */
+.primary-nav .nav-cta {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  padding: 17px 25px;
+  border-radius: 7px;
+  transition: background 0.2s ease,
+              transform 0.2s ease;
+}
+
+.primary-nav .nav-cta:hover {
+  background: #1A425A;
+  transform: translateY(-2px);
+}
+
+/* Responsive navigation */
+@media (max-width: 1050px) {
+  .primary-nav {
+    gap: 18px;
+  }
+
+  .primary-nav > a:not(.nav-cta),
+  .primary-nav .dropdown-toggle {
+    font-size: 14px;
+  }
+}
